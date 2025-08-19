@@ -1,0 +1,16 @@
+/* Home hero uses CSS Grid so image/text align nicely */
+.hero{
+  display:grid;
+  grid-template-columns:220px 1fr;
+  gap:18px; align-items:center; margin:18px 0;
+}
+.hero-photo{
+  width:220px;height:220px;object-fit:cover;border-radius:16px;
+  border:1px solid var(--border);
+}
+
+/* Responsive: stack hero on small screens */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .hero-photo{margin-inline:auto}
+}
